@@ -1,0 +1,1 @@
+Main contains 3 objects: Camera(), ViewPort(), and MainGame(). Initializes and runs tkinter, and pygame, and drives the action of the game.
